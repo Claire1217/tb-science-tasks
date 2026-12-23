@@ -6,7 +6,7 @@ source: terminal-bench-science main @ 8ef49c8 (2026-10-06)
 
 # TB-Science 70 题
 
-先看 [109 题一句话总览](00-题目一句话总览.md)：每题先用一句话说明输入、要做的事和结果；包含本目录的 70 题，以及原 family cards 其余 37 题和主分支另 2 题。
+先看 [70 题一句话总览](00-题目一句话总览.md)：每题用一句话说明输入、要做的事和结果。
 
 Terminal-Bench-Science 主分支上已合并的 70 道题（`https://github.com/harbor-framework/terminal-bench-science`，commit 8ef49c8，2026-10-06 拉取）。目录按仓库路径分：领域 / 子领域 / 题目。每道题一个文件夹，六个文件结构相同：
 
@@ -21,7 +21,7 @@ Terminal-Bench-Science 主分支上已合并的 70 道题（`https://github.com/
 
 通过率来自 Terminal-Bench-Science leaderboard v0.1，格式为 `solved/trials`；题型家族与构造级别为整理标注。
 
-**快速跳转：** [地球科学（8）](#地球科学-earth-sciences8) · [工程科学（9）](#工程科学-engineering-sciences9) · [生命科学（19）](#生命科学-life-sciences19) · [数学科学（17）](#数学科学-mathematical-sciences17) · [物理科学（17）](#物理科学-physical-sciences17) · [109 题一句话总览](00-题目一句话总览.md)
+**快速跳转：** [地球科学（8）](#地球科学-earth-sciences8) · [工程科学（9）](#工程科学-engineering-sciences9) · [生命科学（19）](#生命科学-life-sciences19) · [数学科学（17）](#数学科学-mathematical-sciences17) · [物理科学（17）](#物理科学-physical-sciences17) · [70 题一句话总览](00-题目一句话总览.md)
 
 ## 地球科学 earth-sciences（8）
 
